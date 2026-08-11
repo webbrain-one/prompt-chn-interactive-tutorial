@@ -1,3 +1,5 @@
+
+
 # Anthropic 提示工程交互式教程 - 中文汉化版
 
 欢迎来到 Anthropic 提示工程交互式教程的中文汉化版本！
@@ -59,7 +61,7 @@
 
 ### 环境要求
 
-- Python 3.7+
+- Python 3.8+（兼容 `openai` v1.x 依赖）
 - Jupyter Notebook 或 JupyterLab
 - 大模型 API 密钥
 
@@ -164,4 +166,4 @@ def get_completion(prompt: str):
 
 ---
 
-**准备好开始了吗？请前往 `courses/01_基础提示结构.ipynb` 开始您的提示工程学习之旅！** 
+**准备好开始了吗？请前往 `courses/01_基础提示结构.ipynb` 开始您的提示工程学习之旅！**
